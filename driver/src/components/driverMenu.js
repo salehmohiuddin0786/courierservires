@@ -1,0 +1,18 @@
+export const driverMenuItems = [
+  ["Dashboard", "/"],
+  ["Login", "/login"],
+  ["Register", "/register"],
+  ["Assigned Shipments", "/assigned-shipments"],
+  ["Accept / Reject", "/accept-reject-delivery"],
+  ["Pickup Parcel", "/pickup-parcel"],
+  ["Update Status", "/update-status"],
+  ["Delivery Proof", "/upload-delivery-proof"],
+  ["Signature", "/capture-signature"],
+  ["GPS Tracking", "/live-gps-tracking"],
+  ["Earnings", "/earnings-dashboard"],
+  ["Route Navigation", "/route-navigation"],
+  ["Call Customer", "/call-customer"],
+  ["WhatsApp", "/whatsapp-customer"],
+  ["OTP Verification", "/delivery-otp-verification"],
+  ["Proof Photo", "/delivery-proof-photo"],
+];

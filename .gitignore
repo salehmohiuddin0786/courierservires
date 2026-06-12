@@ -1,0 +1,20 @@
+# Local dev server logs
+*-dev.err.log
+*-dev.out.log
+
+# Dependencies and builds
+**/node_modules/
+**/.next/
+**/build/
+**/dist/
+
+# Local environment files
+**/.env
+**/.env.local
+
+# Runtime uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Backups of nested app repositories
+.nested-git-backups/
